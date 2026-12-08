@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 300" width="880" height="300" font-family="Verdana, Segoe UI, Arial, sans-serif" font-size="12">
+  <title>EUI-PetXP: the standalone Pet XP bar in the hunter colour with its tooltip, the Pet XP Bar block among EllesmereUI's DataBars, and the loyalty colours</title>
+  <defs>
+    <linearGradient id="tt" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0a1028" stop-opacity="0.96"/>
+      <stop offset="1" stop-color="#050918" stop-opacity="0.96"/>
+    </linearGradient>
+    <style>
+      .col { fill: #d8d8e0; font-size: 14px; font-weight: bold; }
+      .label { fill: #8a8fa3; font-size: 11px; }
+      .barBg { fill: #0f0f14; fill-opacity: 0.85; stroke: #000000; stroke-width: 1; }
+      .fill { fill: #aad372; }
+      .text { fill: #ffffff; font-size: 11px; text-anchor: middle; paint-order: stroke; stroke: #000000; stroke-width: 2; }
+      .box { fill: url(#tt); stroke: #8c8c8c; stroke-width: 2; }
+      .tt { fill: #ffffff; }
+      .ttRight { fill: #ffffff; text-anchor: end; }
+      .ttHint { fill: #999999; }
+      .strip { fill: #0f0f14; fill-opacity: 0.85; stroke: #000000; stroke-width: 1; }
+      .blockLabel { fill: #ffffff; font-size: 10px; text-anchor: middle; }
+      .blockOther { fill: #d8d8e0; font-size: 10px; text-anchor: middle; }
+      .thin { fill: #aad372; }
+      .thinBg { fill: #2a2a30; }
+      .xp { fill: #8a4fd9; }
+      .swatchText { fill: #d8d8e0; font-size: 11px; }
+    </style>
+  </defs>
+  <rect width="880" height="300" rx="12" fill="#1b1d26"/>
+
+  <text class="col" x="20" y="36">The Pet XP bar</text>
+  <text class="col" x="500" y="36">Its tooltip</text>
+
+  <!-- The standalone bar: dark background, 1px border, hunter colour, centred text -->
+  <rect class="barBg" x="20" y="52" width="440" height="18"/>
+  <rect class="fill" x="21" y="53" width="277" height="16"/>
+  <text class="text" x="240" y="65">Shadow, <tspan fill="#4a6bc4">Faithful</tspan>, 24 - 63%</text>
+  <text class="label" x="20" y="90">Shown while the pet can gain experience; gone without a pet,</text>
+  <text class="label" x="20" y="105">or while it is at your level, until you level.</text>
+
+  <rect class="box" x="500" y="52" width="360" height="112" rx="4"/>
+  <text class="tt" x="512" y="74">Shadow</text>
+  <text class="tt" x="512" y="92">Level</text><text class="ttRight" x="848" y="92">24</text>
+  <text class="tt" x="512" y="110">XP</text><text class="ttRight" x="848" y="110">8,766 / 13,920 (63.0%)</text>
+  <text class="tt" x="512" y="128">Remaining</text><text class="ttRight" x="848" y="128">5.2K</text>
+  <text class="ttHint" x="512" y="152">Click to open the pet window.</text>
+
+  <!-- EllesmereUI DataBars: the Pet XP Bar block beside the XP block -->
+  <text class="col" x="20" y="196">With EllesmereUI DataBars: a Pet XP Bar block</text>
+  <rect class="strip" x="20" y="210" width="840" height="34"/>
+  <text class="blockOther" x="160" y="224">Level 31 - 42%</text>
+  <rect class="thinBg" x="40" y="231" width="240" height="4"/>
+  <rect class="xp" x="40" y="231" width="101" height="4"/>
+  <text class="blockLabel" x="440" y="224">Shadow, <tspan fill="#4a6bc4">Faithful</tspan>, 24 - 63%</text>
+  <rect class="thinBg" x="320" y="231" width="240" height="4"/>
+  <rect class="thin" x="320" y="231" width="151" height="4"/>
+  <text class="label" x="600" y="230">the XP block, then the Pet XP Bar</text>
+
+  <!-- The loyalty colours, rank 1 to 6, from Friendly to Exalted -->
+  <g transform="translate(20,266)">
+    <rect x="0" width="14" height="14" fill="#4db340"/><text class="swatchText" x="20" y="11">Rebellious</text>
+    <rect x="120" width="14" height="14" fill="#45ab66"/><text class="swatchText" x="140" y="11">Unruly</text>
+    <rect x="240" width="14" height="14" fill="#409e8c"/><text class="swatchText" x="260" y="11">Submissive</text>
+    <rect x="370" width="14" height="14" fill="#4087b3"/><text class="swatchText" x="390" y="11">Dependable</text>
+    <rect x="500" width="14" height="14" fill="#4a6bc4"/><text class="swatchText" x="520" y="11">Faithful</text>
+    <rect x="620" width="14" height="14" fill="#594dcc"/><text class="swatchText" x="640" y="11">Best Friend</text>
+  </g>
+</svg>

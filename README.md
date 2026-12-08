@@ -8,6 +8,8 @@ A hunter pet experience bar for EllesmereUI, built like the Action Bars XP bar
 (dark background, 1px border, centred text in the Action Bars font, tooltip on
 hover). Fill colour is the hunter class colour.
 
+![The Pet XP bar in the hunter colour with the pet's name, loyalty in its rank's colour, level and percentage; its tooltip with level, XP and what is left; the Pet XP Bar block beside the XP block in EllesmereUI's DataBars; the six loyalty colours.](media/petxp.svg)
+
 - Shows only while the pet can gain experience (`GetPetExperience()` max above
   0, pet level below the hunter's), so it stays hidden without a pet, with a
   warlock demon, and while the pet is at the hunter's level, the way
